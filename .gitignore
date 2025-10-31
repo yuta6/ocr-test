@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# --- Input folder ---
+# inputフォルダ内のファイルは無視するが、.gitkeepだけは追跡する
+input/*
+!input/.gitkeep
+
+# --- Output folders inside each OCR model ---
+# 各モデル配下の output フォルダを無視（.gitkeepを除く）
+*/output/*
+!*/output/.gitkeep
